@@ -1,0 +1,23 @@
+@model Dictionary<char, List<Lab_rab_6_BPI_23_01_Baimuratov.Models.Vegetable>>
+
+<h2>Овощи по первой букве</h2>
+
+@foreach (var group in Model)
+{
+    <h3>@group.Key</h3>
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Название</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in group.Value)
+            {
+                <tr>
+                    <td>@item.Name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
